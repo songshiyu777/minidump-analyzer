@@ -19,10 +19,10 @@ Inspect crash dumps, list loaded modules, explore memory regions, search for str
 ## Installation
 
 ```bash
-pip install git+https://github.com/songshiyu777/minidump-analyzer.git
+pip install minidump-analyzer
 ```
 
-Or clone and install locally:
+Or from source:
 
 ```bash
 git clone https://github.com/songshiyu777/minidump-analyzer.git
